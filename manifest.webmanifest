@@ -1,0 +1,16 @@
+{
+  "name": "Prolific",
+  "short_name": "Prolific",
+  "description": "A remote for your Spotify.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#2c2c2e",
+  "theme_color": "#2c2c2e",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

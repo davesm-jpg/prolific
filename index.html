@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-/gceQT9OT6+16Xv9aFMJ5Uc4WM0HWrV8CpMqPpeuGgE='; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' https://api.spotify.com https://accounts.spotify.com https://lrclib.net; base-uri 'none'; form-action 'none'" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#2c2c2e" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Prolific" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="robots" content="noindex" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon-180.png" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+    <title>Prolific</title>
+    <!-- The page opens in the colour it had last time, so OLED black never starts with a grey flash. -->
+    <script>try { document.documentElement.style.background = localStorage['prolific.paper'] || '' } catch {}</script>
+    <script type="module" crossorigin src="./assets/phone-CrbCoCMl.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/phone-D0tPPrSG.css">
+  </head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
