@@ -1,5 +1,5 @@
 /* Keeps the app itself on the phone, so it opens at once and without signal. Music data is never handled here. */
-const NAME = 'prolific-17b736c160', FILES = ['./', 'assets/fraunces-2BQXEtwj.css', 'assets/inter-DwfkZgd7.css', 'assets/js-yaml-CU3FKFUu.js', 'assets/outfit-DJ2wwdAl.css', 'assets/phone-CrbCoCMl.js', 'assets/phone-D0tPPrSG.css', 'assets/sn-pro-BY9m4TCB.css', 'assets/space-grotesk-DuX_NQkh.css', 'assets/unbounded-CIHe3rX7.css', 'manifest.webmanifest', 'icon-180.png'];
+const NAME = 'prolific-a83955b78c', FILES = ['./', 'assets/fraunces-2BQXEtwj.css', 'assets/inter-DwfkZgd7.css', 'assets/js-yaml-CU3FKFUu.js', 'assets/outfit-DJ2wwdAl.css', 'assets/phone-D0tPPrSG.css', 'assets/phone-Z25GQ2tz.js', 'assets/sn-pro-BY9m4TCB.css', 'assets/space-grotesk-DuX_NQkh.css', 'assets/unbounded-CIHe3rX7.css', 'manifest.webmanifest', 'icon-180.png'];
 // Straight from the server: a page the browser kept from the last version would ask for files that are gone.
 self.addEventListener('install', (e) => e.waitUntil(caches.open(NAME).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))));
 // Other pages may share this address, so only Prolific's own old copies are removed.
