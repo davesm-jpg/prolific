@@ -1,5 +1,5 @@
 /* Keeps the app itself on the phone, so it opens at once and without signal. Music data is never handled here. */
-const NAME = 'prolific-6450be20f6', FILES = ['./', 'assets/fraunces-2BQXEtwj.css', 'assets/inter-DwfkZgd7.css', 'assets/js-yaml-CU3FKFUu.js', 'assets/outfit-DJ2wwdAl.css', 'assets/phone-CQCtWItX.css', 'assets/phone-fdkQPcUt.js', 'assets/sn-pro-BY9m4TCB.css', 'assets/space-grotesk-DuX_NQkh.css', 'assets/unbounded-CIHe3rX7.css', 'manifest.webmanifest', 'icon-180.png'];
+const NAME = 'prolific-ff0c19cfaf', FILES = ['./', 'assets/fraunces-2BQXEtwj.css', 'assets/inter-DwfkZgd7.css', 'assets/js-yaml-CU3FKFUu.js', 'assets/outfit-DJ2wwdAl.css', 'assets/phone-CR000wxH.css', 'assets/phone-DNVJqZ_V.js', 'assets/sn-pro-BY9m4TCB.css', 'assets/space-grotesk-DuX_NQkh.css', 'assets/unbounded-CIHe3rX7.css', 'manifest.webmanifest', 'icon-180.png'];
 // Straight from the server: a page the browser kept from the last version would ask for files that are gone.
 self.addEventListener('install', (e) => e.waitUntil(caches.open(NAME).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' }))))));
 // The page says when it's a good moment to swap to this version (newest.ts).
